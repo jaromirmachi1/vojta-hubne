@@ -78,14 +78,14 @@ export const altBundles = customerPaths.map((path) => ({
 
 export const altFeaturedProducts = [
   {
-    id: 'glp-1-support',
-    name: 'GLP-1 Support',
+    id: 'zero-food-noise',
+    name: 'ZERO FOOD NOISE',
     benefits: [
       'Podpora během léčby',
       'Kontrola hladu',
       'Hydratace',
     ],
-    shopifyHandle: 'glp1-support',
+    shopifyHandle: 'zero-food-noise',
     image: glpSupport,
   },
   {

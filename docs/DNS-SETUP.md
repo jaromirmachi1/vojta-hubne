@@ -101,7 +101,7 @@ shop.vojtahubne.cz     CNAME         →  shops.myshopify.com
 | https://vojtahubne.cz | Launch / homepage (Vercel) |
 | https://www.vojtahubne.cz | Stejně → Vercel |
 | https://shop.vojtahubne.cz | Shopify obchod |
-| https://shop.vojtahubne.cz/products/glp1-support | Produkt v Shopify |
+| https://shop.vojtahubne.cz/products/zero-food-noise | Produkt v Shopify |
 
 Nástroje:
 

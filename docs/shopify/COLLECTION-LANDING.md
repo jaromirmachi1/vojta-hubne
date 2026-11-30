@@ -53,7 +53,7 @@ Online Store → Themes → Customize → open `/collections/all`.
 
 In **VH Collection landing**:
 
-- Hero 1 / Hero 2 (defaults: `glp1-support`, `lean-shake-glp-1`)
+- Hero 1 / Hero 2 (defaults: `zero-food-noise`, `lean-shake-glp-1`)
 - Upsell products for the gold links under Add to cart
 - The 3 bundle collections if handles differ
 - Care collection if handle differs

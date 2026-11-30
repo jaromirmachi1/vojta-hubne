@@ -23,9 +23,9 @@ export type Product = {
 
 export const featuredProducts: Product[] = [
   {
-    id: "glp-1-support",
-    slug: "glp-1-support",
-    name: "GLP-1 Support",
+    id: "zero-food-noise",
+    slug: "zero-food-noise",
+    name: "ZERO FOOD NOISE",
     subtitle: "Doplněk stravy",
     tagline: "Energie · Spalování · Kontrola chuti",
     description:
@@ -35,7 +35,7 @@ export const featuredProducts: Product[] = [
     format: "120 kapslí · 82,4 g",
     benefits: ["Kontrola chuti", "Podpora sytosti", "Energie"],
     featured: true,
-    shopifyHandle: "glp1-support",
+    shopifyHandle: "zero-food-noise",
   },
   {
     id: "lean-shake-glp-1",

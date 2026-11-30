@@ -9,7 +9,7 @@ import { eyebrowText } from "../styles/eyebrow";
 const teasers = [
   {
     title: "Doplňky stravy",
-    text: "GLP-1 Support — kapsle pro energii, spalování a kontrolu chuti.",
+    text: "ZERO FOOD NOISE — kapsle pro energii, spalování a kontrolu chuti.",
     sectionId: "produkty",
     image: vitalityImage,
     imageAlt: "Doplňky stravy Vojta Hubne — Aquamin Mg a D3 + K2",

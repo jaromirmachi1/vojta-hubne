@@ -71,7 +71,7 @@ Handles in Shopify must match `src/data/products.ts`.
 
 | Product | Shopify handle |
 |---------|----------------|
-| GLP-1 Support | `glp1-support` |
+| ZERO FOOD NOISE | `zero-food-noise` |
 | Lean Shake GLP-1 | `lean-shake-glp-1` |
 | GHK-Cu Cream | `ghk-cu-cream` |
 | Antiage Cream Emulfeel® | `antiage-cream-emulfeel®` |

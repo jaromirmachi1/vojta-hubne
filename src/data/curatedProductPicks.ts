@@ -31,10 +31,10 @@ export const curatedProductPicks: CuratedProductPick[] = [
     shopifyHandle: 'd3-k2-vapnik',
   },
   {
-    id: 'glp-1-support',
+    id: 'zero-food-noise',
     category: 'Doplněk stravy pro redukční režim',
-    productName: 'GLP-1 Support',
-    shopifyHandle: 'glp1-support',
+    productName: 'ZERO FOOD NOISE',
+    shopifyHandle: 'zero-food-noise',
   },
   {
     id: 'ghk-cu-cream',

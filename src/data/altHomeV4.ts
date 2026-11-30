@@ -72,10 +72,10 @@ function productHref(handle?: string, fallback = catalogUrl) {
 export const altV4Products: Record<string, AltV4Product> = {
   glp1: {
     id: 'glp1',
-    name: 'GLP-1 Support',
+    name: 'ZERO FOOD NOISE',
     badge: 'Nejprodávanější',
     claim: 'Sytost · Kontrola chuti · Energie',
-    reviews: '38 recenzí',
+    reviews: '43 recenzí',
     desc: 'Komplex s Carolean™, berberinem, gymnemou a kreatinem pro podporu sytosti, metabolismu a energie. Výživová podpora během hubnutí.',
     bullets: [
       'Podpora sytosti během redukčního režimu',
@@ -91,7 +91,7 @@ export const altV4Products: Record<string, AltV4Product> = {
       },
     ],
     value: 1190,
-    shopifyHandle: 'glp1-support',
+    shopifyHandle: 'zero-food-noise',
     image: glpSupport,
     why: 'Sytost a kontrola chuti',
     unit: '120 kapslí',
@@ -529,7 +529,7 @@ export const altV4Daily = [
   {
     time: 'RÁNO',
     title: 'Doplňky nalačno',
-    text: 'GLP-1 Support podle etikety, k tomu D3 + K2 + Vápník. Pokud řešíte zažívání, přidejte BIOME 4 před jídlem.',
+    text: 'ZERO FOOD NOISE podle etikety, k tomu D3 + K2 + Vápník. Pokud řešíte zažívání, přidejte BIOME 4 před jídlem.',
   },
   {
     time: 'DEN',
@@ -637,7 +637,7 @@ export const altV4GlossaryCopy = {
 export const altV4Glossary = [
   {
     term: 'Carolean™',
-    text: 'Standardizovaný extrakt, který v GLP-1 Supportu tvoří hlavní podíl — 3 200 mg v denní dávce. Uvádíme přesné množství, ne „proprietární směs“.',
+    text: 'Standardizovaný extrakt, který v ZERO FOOD NOISE tvoří hlavní podíl — 3 200 mg v denní dávce. Uvádíme přesné množství, ne „proprietární směs“.',
   },
   {
     term: 'Berberin',
@@ -657,7 +657,7 @@ export const altV4Glossary = [
   },
   {
     term: 'VinOgrape™',
-    text: 'VinOgrape™ je extrakt z hroznů obsahující přirozeně se vyskytující rostlinné polyfenoly. GLP-1 Support obsahuje 300 mg VinOgrape™ v doporučené denní dávce.',
+    text: 'VinOgrape™ je extrakt z hroznů obsahující přirozeně se vyskytující rostlinné polyfenoly. ZERO FOOD NOISE obsahuje 300 mg VinOgrape™ v doporučené denní dávce.',
   },
 ] as const
 
@@ -678,7 +678,7 @@ export const altV4Reviews = [
     id: '2',
     text: '„Je to opravdová podpora, účinně podpoří snahu o změnu ve stravování. Beru 3 kapsle dopoledne a zvládám nastavený stravovací plán v naprosté pohodě.“',
     who: 'Šárka Sirůčková',
-    what: 'GLP-1 Support',
+    what: 'ZERO FOOD NOISE',
   },
   {
     id: '3',

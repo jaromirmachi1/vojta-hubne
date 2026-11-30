@@ -178,7 +178,7 @@ export const comparisonTiers: {
   highlighted?: boolean
   badge?: string
 }[] = [
-  { id: 'start', name: 'Start', productHandle: 'glp1-support' },
+  { id: 'start', name: 'Start', productHandle: 'zero-food-noise' },
   { id: 'premium', name: 'Premium', productHandle: 'lean-shake-glp-1' },
   { id: 'vip', name: 'VIP', productHandle: 'glp-1-support-lean-shake' },
   {
@@ -337,7 +337,7 @@ export const reviews = [
       'Líbí se mi, že za značkou stojí někdo, kdo to sám prošel. Působí to upřímně, ne jako reklama.',
     name: 'Jana',
     city: 'Ostrava',
-    product: 'GLP-1 Support',
+    product: 'ZERO FOOD NOISE',
     rating: 5,
   },
   {

@@ -2,10 +2,10 @@ import glpGenericImage from '../assets/genericglp.png'
 import glpSupportImage from '../assets/glp11.png'
 import { getShopifyProductUrl } from '../utils/shopify'
 
-/** Mock comparison — GLP-1 Support vs. generic. */
+/** Mock comparison — ZERO FOOD NOISE vs. generic. */
 export const glpSupportComparison = {
-  productId: 'glp-1-support',
-  productName: 'GLP-1 Support',
+  productId: 'zero-food-noise',
+  productName: 'ZERO FOOD NOISE',
   headline: 'Zajímej se o to opravdu důležité:',
   headlineHighlight: 'srovnání',
   competitor: {
@@ -23,7 +23,7 @@ export const glpSupportComparison = {
     ],
   },
   ours: {
-    shortName: 'Vojta Hubne GLP-1 Support',
+    shortName: 'Vojta Hubne ZERO FOOD NOISE',
     ingredientCountLabel: '5 aktivních látek',
     visualImage: glpSupportImage,
     ingredients: [
@@ -36,7 +36,7 @@ export const glpSupportComparison = {
     summary: 'Prémiová formule — ne náhodná směs',
   },
   cta: {
-    label: 'Více o GLP-1 Support',
-    href: `${getShopifyProductUrl('glp1-support')}?variant=59680004145486`,
+    label: 'Více o ZERO FOOD NOISE',
+    href: `${getShopifyProductUrl('zero-food-noise')}`,
   },
 } as const
